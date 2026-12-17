@@ -4,204 +4,185 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Iman Ahsani Yasfin — web development, UI/UX, vector design, and networking.">
+  <meta name="theme-color" content="#090a0c">
   <link rel="stylesheet" href="style.css">
-  <title>My Website</title>
+  <title>Iman Ahsani Yasfin — Portfolio</title>
 </head>
 
 <body>
-  <!-- Header -->
-  <section id="header">
-    <div class="header container">
-      <div class="nav-bar">
-        <div class="brand">
-          <a href="#hero">
-            <h1><span>I</span>man<span> A</span>ahsani<span> Y</span>asfin</h1>
+  <div class="site-shell">
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#hero" aria-label="Iman Ahsani Yasfin, home">I</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="primary-navigation">
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="primary-navigation">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-layout container">
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio · Indonesia</p>
+          <h1>Iman Ahsani <span>Yasfin.</span></h1>
+          <p class="hero-copy">Web developer and visual designer creating clear, thoughtful experiences for the web.</p>
+          <div class="hero-actions">
+            <a class="button" href="mailto:imanahsaniy@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-specialties">Frontend development <span>·</span> UI/UX <span>·</span> Visual design</p>
+        </div>
+        <div class="hero-visual">
+          <span class="hero-orb hero-orb-small" aria-hidden="true"></span>
+          <span class="hero-orb hero-orb-bottom" aria-hidden="true"></span>
+          <div class="hero-frame">
+            <img src="./img/img-2.png" alt="Illustrated avatar of Iman Ahsani Yasfin">
+          </div>
+          <div class="hero-float-card">
+            <span class="project-type">Design-minded developer</span>
+            <strong>Curiosity meets craft.</strong>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-link" href="#experience"><span class="scroll-line"></span> Scroll to explore</a>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What I do</p>
+          <h2>Experience &amp; skills</h2>
+          <p>Web development, visual design, and practical networking experience.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <span class="card-number">01</span>
+            <h3>Web development</h3>
+            <p>Building and maintaining websites and web applications.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="card-number">02</span>
+            <h3>UI/UX design</h3>
+            <p>Creating clear, intuitive digital experiences around user needs.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="card-number">03</span>
+            <h3>Vector design</h3>
+            <p>Crafting vector artwork with shapes, lines, and careful detail.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="card-number">04</span>
+            <h3>Networking</h3>
+            <p>Training in computer networks, setup, and troubleshooting.</p>
+          </article>
+        </div>
+        <p class="experience-note reveal">Two months of intensive training at PT Terabit, plus production experience at CV AW Production.</p>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow">Selected work</p>
+              <h2>What’s new?</h2>
+          </div>
+          <p>Recent projects in web development, UI/UX, and visual design.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card reveal" href="https://sistempenitipansnack.web.id/" target="_blank" rel="noopener noreferrer">
+            <img src="./img/snack.png" alt="Preview of the snack food sales system">
+            <div class="project-copy">
+              <span class="project-type">Web application</span>
+              <h3>Snack Food Sales System</h3>
+              <span class="project-link">Visit project <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+          <a class="project-card reveal" href="https://www.figma.com/proto/Ji2DrFc0USPP8hXoHAnIB8/jasa-edit-foto-vektor-dan-wpap-melalui-website?node-id=5-26&amp;viewport=1121%2C124%2C0.12&amp;t=TfTvyTO96hlR0dlI-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=5%3A26"
+            target="_blank" rel="noopener noreferrer">
+            <img src="./img/uiux.png" alt="Preview of the vector and WPAP editing service prototype">
+            <div class="project-copy">
+              <span class="project-type">UI/UX prototype</span>
+              <h3>Vector &amp; WPAP Editing Service</h3>
+              <span class="project-link">View prototype <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+          <article class="project-card project-art reveal">
+            <img src="./img/vectorartpng.png" alt="Vector portrait artwork">
+            <div class="project-copy">
+              <span class="project-type">Visual design</span>
+              <h3>Vector Artwork</h3>
+              <span class="project-link">Portrait illustrations</span>
+            </div>
+          </article>
+          <a class="project-card project-mission reveal" href="https://mission-intermediate-frontend-b.vercel.app/"
+            target="_blank" rel="noopener noreferrer">
+            <div class="mission-preview" aria-hidden="true">
+              <span>MISSION</span>
+              <span class="preview-mark">B<span>.</span></span>
+              <span>INTERMEDIATE FRONTEND</span>
+            </div>
+            <div class="project-copy">
+              <span class="project-type">Frontend project</span>
+              <h3>Mission Intermediate Frontend</h3>
+              <span class="project-link">Visit project <span aria-hidden="true">↗</span></span>
+            </div>
           </a>
         </div>
-        <div class="nav-list">
-          <div class="hamburger">
-            <div class="bar"></div>
-          </div>
-          <ul>
-            <li><a href="#hero" data-after="Home">Home</a></li>
-            <li><a href="#services" data-after="Service">Experience</a></li>
-            <li><a href="#projects" data-after="Projects">Projects</a></li>
-            <li><a href="#about" data-after="About">About</a></li>
-            <li><a href="#contact" data-after="Contact">Contact</a></li>
-          </ul>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-layout container reveal">
+        <div class="about-copy">
+          <p class="eyebrow">A little about me</p>
+          <h2>Curious by nature.<br>Grounded in technology.</h2>
+          <p>I’m an Informatics Engineering student and a Computer &amp; Network Engineering graduate from Syubbanul
+            Wathon Tegalrejo Vocational School. I work across frontend development, UI/UX, and vector design, with a
+            focus on creating practical digital experiences.</p>
+          <a class="text-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-aside">
+          <p class="eyebrow">My background</p>
+          <div><span>01</span><p>Informatics Engineering</p></div>
+          <div><span>02</span><p>Computer &amp; Network Engineering</p></div>
+          <div><span>03</span><p>Temanggung, Central Java</p></div>
         </div>
       </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let’s make something good.</h2>
+          <p>Have a project or opportunity in mind? I’d be glad to hear from you.</p>
+        </div>
+        <div class="contact-links reveal">
+          <a href="mailto:imanahsaniy@gmail.com">imanahsaniy@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="tel:+6287767480331">+62 877-6748-0331 <span aria-hidden="true">↗</span></a>
+          <p>Wonoboyo, Temanggung, Central Java</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a class="brand" href="#hero" aria-label="Back to top">I</a>
+      <p>© 2026 Iman Ahsani Yasfin</p>
     </div>
-  </section>
-  <!-- End Header -->
-
-
-  <!-- Hero Section  -->
-  <section id="hero">
-    <div class="hero container">
-      <div>
-        <h1>Hello, <span></span></h1>
-        <h1>My Name is <span></span></h1>
-        <h1>Iman <span></span></h1>
-        <a href="#projects" type="button" class="cta">Portfolio</a>
-      </div>
-    </div>
-  </section>
-  <!-- End Hero Section  -->
-
-  <!-- Service Section -->
-  <section id="services">
-    <div class="services container">
-      <div class="service-top">
-        <h1 class="section-title">Experience</h1>
-        <p>I am a graduate of Vocational High School majoring in Computer Engineering and Networking with expertise in
-          computer networking. I have attended intensive training for 2 months with PT Terabit, which strengthened my
-          technical skills and professionalism. In addition, I also have work experience as a production staff at CV AW
-          Production, where I learned to manage the production process efficiently and work in a team. With this
-          combination of experience and skills, I am ready to face new challenges and make the best contribution.</p>
-      </div>
-      <div class="service-bottom">
-        <div class="service-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>Vektor Design</h2>
-          <p>Vector designs are images or designs created from a collection of points and lines based on mathematical
-            formulas. Vector is a type of graphic in graphic design, apart from bitmap.</p>
-        </div>
-        <div class="service-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>UI/UX Design</h2>
-          <p>Design user experiences that are efficient, intuitive, and meet user needs holistically. UX designers must
-            understand user habits and needs when operating digital products or services</p>
-        </div>
-        <div class="service-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>Technical Networking</h2>
-          <p>A network technician is a person responsible for computer networks and the internet, including designing,
-            installing, configuring, maintaining and repairing networks.</p>
-        </div>
-        <div class="service-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>Web Developer</h2>
-          <p>A web developer is a professional whose job is to create, develop and maintain websites or web
-            applications. Web developers also understand website creation and programming languages.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Service Section -->
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <div class="projects container">
-      <div class="projects-header">
-        <h1 class="section-title">Recent <span>Projects</span></h1>
-      </div>
-      <div class="all-projects">
-        <a href="https://sistempenitipansnack.web.id/">
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Snack Food Sales System</h1>
-              <h2>A system aimed at street vendors</h2>
-              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, iusto cupiditate voluptatum impedit unde
-                rem ipsa distinctio illum quae mollitia ut, accusantium eius odio ducimus illo neque atque libero non
-                sunt harum? Ipsum repellat animi, fugit architecto voluptatum odit et!</p>
-            </div>
-            <div class="project-img">
-              <img src="./img/snack.png" alt="img">
-            </div>
-          </div>
-        </a>
-
-        <a
-          href="https://www.figma.com/proto/Ji2DrFc0USPP8hXoHAnIB8/jasa-edit-foto-vektor-dan-wpap-melalui-website?node-id=5-26&viewport=1121%2C124%2C0.12&t=TfTvyTO96hlR0dlI-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=5%3A26">
-          <div class="project-item">
-            <div class="project-info">
-              <h1>UI/UX Prototype</h1>
-              <h2>vector and WPAP editing service website</h2>
-              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, iusto cupiditate voluptatum impedit unde
-                rem ipsa distinctio illum quae mollitia ut, accusantium eius odio ducimus illo neque atque libero non
-                sunt harum? Ipsum repellat animi, fugit architecto voluptatum odit et!</p>
-            </div>
-            <div class="project-img">
-              <img src="./img/uiux.png" alt="img">
-            </div>
-          </div>
-        </a>
-
-        <div class="project-item">
-          <div class="project-info">
-            <h1>Vector Designer</h1>
-            <h2>Shape of objects and human faces</h2>
-            <p>Vector designs are images or designs created from a collection of points and lines based on mathematical
-              formulas. Vector is a type of graphic in graphic design, apart from bitmap.</p>
-          </div>
-          <div class="project-img">
-            <img src="./img/vectorartpng.png" alt="img">
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <!-- End Projects Section -->
-
-  <!-- About Section -->
-  <section id="about">
-    <div class="about container">
-      <div class="col-left">
-        <div class="about-img">
-          <img src="./img/img-2.png" alt="img">
-        </div>
-      </div>
-      <div class="col-right">
-        <h1 class="section-title">About <span>me</span></h1>
-        <h2>Iman Ahsani Yasfin</h2>
-        <p>
-          I am s
-          an undergraduate student in Informatics Engineering who has expertise in web programming, vector design, and
-          network engineering. With an educational background as a graduate of Syubbanul Wathon Tegalrejo Vocational
-          School majoring in Computer and Network Engineering, I continue to be committed to developing my abilities and
-          creativity in the world of technology and design. Armed with extensive experience and knowledge, I am ready to
-          present innovative solutions in the IT and design fields.</p>
-
-      </div>
-    </div>
-  </section>
-  <!-- End About Section -->
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="contact container">
-      <div>
-        <h1 class="section-title">Contact <span>info</span></h1>
-      </div>
-      <div class="contact-items">
-        <div class="contact-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/phone.png" /></div>
-          <div class="contact-info">
-            <h1>Phone</h1>
-            <h2>+62-8776-7480-331</h2>
-
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/new-post.png" /></div>
-          <div class="contact-info">
-            <h1>Email</h1>
-            <h2>imanahsaniy@gmail.com</h2>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/map-marker.png" /></div>
-          <div class="contact-info">
-            <h1>Address</h1>
-            <h2>Wonoboyo, Wonoboyo, Temanggung, Center Java</h2>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Contact Section -->
+  </footer>
+  </div>
 
   <script src="./app.js"></script>
 </body>
