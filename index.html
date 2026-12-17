@@ -1,190 +1,283 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Iman Ahsani Yasfin — web development, UI/UX, vector design, and networking."
+    />
+    <meta name="theme-color" content="#090a0c" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Iman Ahsani Yasfin — Portfolio</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Iman Ahsani Yasfin — web development, UI/UX, vector design, and networking.">
-  <meta name="theme-color" content="#090a0c">
-  <link rel="stylesheet" href="style.css">
-  <title>Iman Ahsani Yasfin — Portfolio</title>
-</head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+          <a class="brand" href="#hero" aria-label="Iman Ahsani Yasfin, home"
+            >I</a
+          >
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="primary-navigation">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li>
+              <a class="nav-contact" href="#contact"
+                >Contact <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </header>
 
-<body>
-  <div class="site-shell">
-  <header class="site-header" id="header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#hero" aria-label="Iman Ahsani Yasfin, home">I</a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
-        aria-controls="primary-navigation">
-        <span></span>
-      </button>
-      <ul class="nav-menu" id="primary-navigation">
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="hero">
-      <div class="hero-layout container">
-        <div class="hero-content">
-          <p class="eyebrow">Portfolio · Indonesia</p>
-          <h1>Iman Ahsani <span>Yasfin.</span></h1>
-          <p class="hero-copy">Web developer and visual designer creating clear, thoughtful experiences for the web.</p>
-          <div class="hero-actions">
-            <a class="button" href="mailto:imanahsaniy@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-layout container">
+            <div class="hero-content">
+              <p class="eyebrow">Portfolio · Indonesia</p>
+              <h1>Iman Ahsani <span>Yasfin.</span></h1>
+              <p class="hero-copy">
+                Web developer and visual designer creating clear, thoughtful
+                experiences for the web.
+              </p>
+              <div class="hero-actions">
+                <a class="button" href="mailto:imanahsaniy@gmail.com"
+                  >Email me <span aria-hidden="true">↗</span></a
+                >
+                <a class="text-link" href="#projects"
+                  >Explore projects <span aria-hidden="true">↓</span></a
+                >
+              </div>
+              <p class="hero-specialties">
+                Frontend development <span>·</span> UI/UX <span>·</span> Visual
+                design
+              </p>
+            </div>
+            <div class="hero-visual">
+              <span class="hero-orb hero-orb-small" aria-hidden="true"></span>
+              <span class="hero-orb hero-orb-bottom" aria-hidden="true"></span>
+              <div class="hero-frame">
+                <img
+                  src="./img/img2.png"
+                  alt="Illustrated avatar of Iman Ahsani Yasfin"
+                />
+              </div>
+              <div class="hero-float-card">
+                <span class="project-type">Design-minded developer</span>
+                <strong>Curiosity meets craft.</strong>
+              </div>
+            </div>
           </div>
-          <p class="hero-specialties">Frontend development <span>·</span> UI/UX <span>·</span> Visual design</p>
-        </div>
-        <div class="hero-visual">
-          <span class="hero-orb hero-orb-small" aria-hidden="true"></span>
-          <span class="hero-orb hero-orb-bottom" aria-hidden="true"></span>
-          <div class="hero-frame">
-            <img src="./img/img-2.png" alt="Illustrated avatar of Iman Ahsani Yasfin">
+          <a class="scroll-link" href="#experience"
+            ><span class="scroll-line"></span> Scroll to explore</a
+          >
+        </section>
+
+        <section class="section experience" id="experience">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">What I do</p>
+              <h2>Experience &amp; skills</h2>
+              <p>
+                Web development, visual design, and practical networking
+                experience.
+              </p>
+            </div>
+            <div class="skill-grid">
+              <article class="skill-card reveal">
+                <span class="card-number">01</span>
+                <h3>Web development</h3>
+                <p>Building and maintaining websites and web applications.</p>
+              </article>
+              <article class="skill-card reveal">
+                <span class="card-number">02</span>
+                <h3>UI/UX design</h3>
+                <p>
+                  Creating clear, intuitive digital experiences around user
+                  needs.
+                </p>
+              </article>
+              <article class="skill-card reveal">
+                <span class="card-number">03</span>
+                <h3>Vector design</h3>
+                <p>
+                  Crafting vector artwork with shapes, lines, and careful
+                  detail.
+                </p>
+              </article>
+              <article class="skill-card reveal">
+                <span class="card-number">04</span>
+                <h3>Networking</h3>
+                <p>
+                  Training in computer networks, setup, and troubleshooting.
+                </p>
+              </article>
+            </div>
+            <p class="experience-note reveal">
+              Two months of intensive training at PT Terabit, plus production
+              experience at CV AW Production.
+            </p>
           </div>
-          <div class="hero-float-card">
-            <span class="project-type">Design-minded developer</span>
-            <strong>Curiosity meets craft.</strong>
+        </section>
+
+        <section class="section projects" id="projects">
+          <div class="container">
+            <div class="section-heading section-heading-row reveal">
+              <div>
+                <p class="eyebrow">Selected work</p>
+                <h2>What’s new?</h2>
+              </div>
+              <p>
+                Recent projects in web development, UI/UX, and visual design.
+              </p>
+            </div>
+            <div class="project-grid">
+              <a
+                class="project-card reveal"
+                href="https://sistempenitipansnack.web.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="./img/snack.png"
+                  alt="Preview of the snack food sales system"
+                />
+                <div class="project-copy">
+                  <span class="project-type">Web application</span>
+                  <h3>Snack Food Sales System</h3>
+                  <span class="project-link"
+                    >Visit project <span aria-hidden="true">↗</span></span
+                  >
+                </div>
+              </a>
+              <a
+                class="project-card reveal"
+                href="https://www.figma.com/proto/Ji2DrFc0USPP8hXoHAnIB8/jasa-edit-foto-vektor-dan-wpap-melalui-website?node-id=5-26&amp;viewport=1121%2C124%2C0.12&amp;t=TfTvyTO96hlR0dlI-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=5%3A26"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="./img/uiux.png"
+                  alt="Preview of the vector and WPAP editing service prototype"
+                />
+                <div class="project-copy">
+                  <span class="project-type">UI/UX prototype</span>
+                  <h3>Vector &amp; WPAP Editing Service</h3>
+                  <span class="project-link"
+                    >View prototype <span aria-hidden="true">↗</span></span
+                  >
+                </div>
+              </a>
+              <article class="project-card project-art reveal">
+                <img
+                  src="./img/vectorartpng.png"
+                  alt="Vector portrait artwork"
+                />
+                <div class="project-copy">
+                  <span class="project-type">Visual design</span>
+                  <h3>Vector Artwork</h3>
+                  <span class="project-link">Portrait illustrations</span>
+                </div>
+              </article>
+              <a
+                class="project-card project-mission reveal"
+                href="https://mission-intermediate-frontend-b.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div class="mission-preview" aria-hidden="true">
+                  <span>MISSION</span>
+                  <span class="preview-mark">B<span>.</span></span>
+                  <span>INTERMEDIATE FRONTEND</span>
+                </div>
+                <div class="project-copy">
+                  <span class="project-type">Frontend project</span>
+                  <h3>Mission Intermediate Frontend</h3>
+                  <span class="project-link"
+                    >Visit project <span aria-hidden="true">↗</span></span
+                  >
+                </div>
+              </a>
+            </div>
           </div>
-        </div>
-      </div>
-      <a class="scroll-link" href="#experience"><span class="scroll-line"></span> Scroll to explore</a>
-    </section>
+        </section>
 
-    <section class="section experience" id="experience">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">What I do</p>
-          <h2>Experience &amp; skills</h2>
-          <p>Web development, visual design, and practical networking experience.</p>
-        </div>
-        <div class="skill-grid">
-          <article class="skill-card reveal">
-            <span class="card-number">01</span>
-            <h3>Web development</h3>
-            <p>Building and maintaining websites and web applications.</p>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">02</span>
-            <h3>UI/UX design</h3>
-            <p>Creating clear, intuitive digital experiences around user needs.</p>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">03</span>
-            <h3>Vector design</h3>
-            <p>Crafting vector artwork with shapes, lines, and careful detail.</p>
-          </article>
-          <article class="skill-card reveal">
-            <span class="card-number">04</span>
-            <h3>Networking</h3>
-            <p>Training in computer networks, setup, and troubleshooting.</p>
-          </article>
-        </div>
-        <p class="experience-note reveal">Two months of intensive training at PT Terabit, plus production experience at CV AW Production.</p>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="container">
-        <div class="section-heading section-heading-row reveal">
-          <div>
-            <p class="eyebrow">Selected work</p>
-              <h2>What’s new?</h2>
+        <section class="section about" id="about">
+          <div class="about-layout container reveal">
+            <div class="about-copy">
+              <p class="eyebrow">A little about me</p>
+              <h2>Curious by nature.<br />Grounded in technology.</h2>
+              <p>
+                I’m an Informatics Engineering student and a Computer &amp;
+                Network Engineering graduate from Syubbanul Wathon Tegalrejo
+                Vocational School. I work across frontend development, UI/UX,
+                and vector design, with a focus on creating practical digital
+                experiences.
+              </p>
+              <a class="text-link" href="#contact"
+                >Let’s connect <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="about-aside">
+              <p class="eyebrow">My background</p>
+              <div>
+                <span>01</span>
+                <p>Informatics Engineering</p>
+              </div>
+              <div>
+                <span>02</span>
+                <p>Computer &amp; Network Engineering</p>
+              </div>
+              <div>
+                <span>03</span>
+                <p>Temanggung, Central Java</p>
+              </div>
+            </div>
           </div>
-          <p>Recent projects in web development, UI/UX, and visual design.</p>
-        </div>
-        <div class="project-grid">
-          <a class="project-card reveal" href="https://sistempenitipansnack.web.id/" target="_blank" rel="noopener noreferrer">
-            <img src="./img/snack.png" alt="Preview of the snack food sales system">
-            <div class="project-copy">
-              <span class="project-type">Web application</span>
-              <h3>Snack Food Sales System</h3>
-              <span class="project-link">Visit project <span aria-hidden="true">↗</span></span>
-            </div>
-          </a>
-          <a class="project-card reveal" href="https://www.figma.com/proto/Ji2DrFc0USPP8hXoHAnIB8/jasa-edit-foto-vektor-dan-wpap-melalui-website?node-id=5-26&amp;viewport=1121%2C124%2C0.12&amp;t=TfTvyTO96hlR0dlI-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=5%3A26"
-            target="_blank" rel="noopener noreferrer">
-            <img src="./img/uiux.png" alt="Preview of the vector and WPAP editing service prototype">
-            <div class="project-copy">
-              <span class="project-type">UI/UX prototype</span>
-              <h3>Vector &amp; WPAP Editing Service</h3>
-              <span class="project-link">View prototype <span aria-hidden="true">↗</span></span>
-            </div>
-          </a>
-          <article class="project-card project-art reveal">
-            <img src="./img/vectorartpng.png" alt="Vector portrait artwork">
-            <div class="project-copy">
-              <span class="project-type">Visual design</span>
-              <h3>Vector Artwork</h3>
-              <span class="project-link">Portrait illustrations</span>
-            </div>
-          </article>
-          <a class="project-card project-mission reveal" href="https://mission-intermediate-frontend-b.vercel.app/"
-            target="_blank" rel="noopener noreferrer">
-            <div class="mission-preview" aria-hidden="true">
-              <span>MISSION</span>
-              <span class="preview-mark">B<span>.</span></span>
-              <span>INTERMEDIATE FRONTEND</span>
-            </div>
-            <div class="project-copy">
-              <span class="project-type">Frontend project</span>
-              <h3>Mission Intermediate Frontend</h3>
-              <span class="project-link">Visit project <span aria-hidden="true">↗</span></span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section class="section about" id="about">
-      <div class="about-layout container reveal">
-        <div class="about-copy">
-          <p class="eyebrow">A little about me</p>
-          <h2>Curious by nature.<br>Grounded in technology.</h2>
-          <p>I’m an Informatics Engineering student and a Computer &amp; Network Engineering graduate from Syubbanul
-            Wathon Tegalrejo Vocational School. I work across frontend development, UI/UX, and vector design, with a
-            focus on creating practical digital experiences.</p>
-          <a class="text-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="about-aside">
-          <p class="eyebrow">My background</p>
-          <div><span>01</span><p>Informatics Engineering</p></div>
-          <div><span>02</span><p>Computer &amp; Network Engineering</p></div>
-          <div><span>03</span><p>Temanggung, Central Java</p></div>
-        </div>
-      </div>
-    </section>
+        <section class="section contact" id="contact">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Get in touch</p>
+              <h2>Let’s make something good.</h2>
+              <p>
+                Have a project or opportunity in mind? I’d be glad to hear from
+                you.
+              </p>
+            </div>
+            <div class="contact-links reveal">
+              <a href="mailto:imanahsaniy@gmail.com"
+                >imanahsaniy@gmail.com <span aria-hidden="true">↗</span></a
+              >
+              <a href="tel:+6287767480331"
+                >+62 877-6748-0331 <span aria-hidden="true">↗</span></a
+              >
+              <p>Wonoboyo, Temanggung, Central Java</p>
+            </div>
+          </div>
+        </section>
+      </main>
 
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Get in touch</p>
-          <h2>Let’s make something good.</h2>
-          <p>Have a project or opportunity in mind? I’d be glad to hear from you.</p>
+      <footer class="footer">
+        <div class="container">
+          <a class="brand" href="#hero" aria-label="Back to top">I</a>
+          <p>© 2026 Iman Ahsani Yasfin</p>
         </div>
-        <div class="contact-links reveal">
-          <a href="mailto:imanahsaniy@gmail.com">imanahsaniy@gmail.com <span aria-hidden="true">↗</span></a>
-          <a href="tel:+6287767480331">+62 877-6748-0331 <span aria-hidden="true">↗</span></a>
-          <p>Wonoboyo, Temanggung, Central Java</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <a class="brand" href="#hero" aria-label="Back to top">I</a>
-      <p>© 2026 Iman Ahsani Yasfin</p>
+      </footer>
     </div>
-  </footer>
-  </div>
 
-  <script src="./app.js"></script>
-</body>
-
+    <script src="./app.js"></script>
+  </body>
 </html>
